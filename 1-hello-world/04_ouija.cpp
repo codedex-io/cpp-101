@@ -3,9 +3,9 @@
 
 #include <iostream> 
 
-// This is an Ouija Board!
-
 int main() {
+  // This is an Ouija Board!
+  
   std::cout << "-----------------------------------\n";
   std::cout << "|          x YES   NO  x          |\n";
   std::cout << "|                                 |\n";
